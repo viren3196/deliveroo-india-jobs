@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T13:37:54.274Z",
+  "fetchedAt": "2026-12-30T23:32:11.005Z",
   "companies": {
     "salesforce": {
       "name": "Salesforce",
@@ -17,26 +17,7 @@
       "name": "LinkedIn",
       "targetRole": "Senior Software Engineer",
       "careersUrl": "https://www.linkedin.com/jobs/search/?f_C=1337&geoId=102713980",
-      "jobs": [
-        {
-          "id": "sr-software-engineer-servicenow-at-linkedin-4496598473",
-          "title": "Sr Software Engineer - Servicenow",
-          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-servicenow-at-linkedin-4496598473",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "LinkedIn",
-          "type": "Full time",
-          "postedDate": "2026-12-22"
-        },
-        {
-          "id": "sr-software-engineer-msft-dynamics-at-linkedin-4502092588",
-          "title": "Sr. Software Engineer - MSFT Dynamics",
-          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-msft-dynamics-at-linkedin-4502092588",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "LinkedIn",
-          "type": "Full time",
-          "postedDate": "2026-12-18"
-        }
-      ]
+      "jobs": []
     },
     "confluent": {
       "name": "Confluent",
@@ -612,6 +593,15 @@
           "postedDate": "2026-12-23"
         },
         {
+          "id": "senior-devops-engineer-at-youtrip-4505675389",
+          "title": "Senior DevOps Engineer",
+          "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-youtrip-4505675389",
+          "location": "Chennai, Tamil Nadu, India",
+          "department": "YouTrip",
+          "type": "Easy Apply",
+          "postedDate": "2026-12-23"
+        },
+        {
           "id": "senior-software-engineer-at-scapia-4504455079",
           "title": "Senior Software Engineer",
           "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-scapia-4504455079",
@@ -630,15 +620,6 @@
           "postedDate": "2026-12-22"
         },
         {
-          "id": "senior-software-engineer-at-tipsons-group-4505171034",
-          "title": "Senior Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-tipsons-group-4505171034",
-          "location": "Ahmedabad, Gujarat, India",
-          "department": "Tipsons Group",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-22"
-        },
-        {
           "id": "senior-java-software-engineer-at-trueid-4494824640",
           "title": "Senior Java Software Engineer",
           "url": "https://in.linkedin.com/jobs/view/senior-java-software-engineer-at-trueid-4494824640",
@@ -648,31 +629,13 @@
           "postedDate": "2026-12-22"
         },
         {
-          "id": "senior-software-engineer-full-stack-python-at-hyring%C2%AE-4504597518",
-          "title": "Senior Software Engineer (Full Stack, Python)",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-full-stack-python-at-hyring%C2%AE-4504597518",
-          "location": "Chennai, Tamil Nadu, India",
-          "department": "Hyring®",
+          "id": "senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4503366403",
+          "title": "Senior Cloud &amp; On-Prem Infrastructure Engineer",
+          "url": "https://in.linkedin.com/jobs/view/senior-cloud-on-prem-infrastructure-engineer-at-whitefield-careers-4503366403",
+          "location": "Mumbai, Maharashtra, India",
+          "department": "Whitefield Careers",
           "type": "Easy Apply",
-          "postedDate": "2026-12-21"
-        },
-        {
-          "id": "full-stack-senior-software-engineer-at-legion-technologies-4493889312",
-          "title": "Full Stack Senior Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/full-stack-senior-software-engineer-at-legion-technologies-4493889312",
-          "location": "Pune District, Maharashtra, India",
-          "department": "Legion Technologies",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-18"
-        },
-        {
-          "id": "senior-software-engineer-at-novac-technology-solutions-4503970949",
-          "title": "Senior Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-novac-technology-solutions-4503970949",
-          "location": "Chennai, Tamil Nadu, India",
-          "department": "Novac Technology Solutions",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-18"
+          "postedDate": "2026-12-19"
         },
         {
           "id": "senior-java-backend-developer-at-viyansys-solutions-private-limited-4503949420",
@@ -693,15 +656,6 @@
           "postedDate": "2026-12-18"
         },
         {
-          "id": "senior-software-engineer-c%2B%2B-backend-remote-at-jitterbit-4479255878",
-          "title": "Senior Software Engineer  C++ - Backend - Remote",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%2B%2B-backend-remote-at-jitterbit-4479255878",
-          "location": "Pune/Pimpri-Chinchwad Area",
-          "department": "Jitterbit",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-17"
-        },
-        {
           "id": "senior-backend-developer-onsite-at-srm-technologies-4502339515",
           "title": "Senior Backend Developer | Onsite",
           "url": "https://in.linkedin.com/jobs/view/senior-backend-developer-onsite-at-srm-technologies-4502339515",
@@ -720,29 +674,20 @@
           "postedDate": "2026-12-17"
         },
         {
-          "id": "senior-software-engineer-python-django-kolkata-at-expertrons-delhi-4502365592",
-          "title": "Senior Software Engineer(Python Django) - Kolkata",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-python-django-kolkata-at-expertrons-delhi-4502365592",
-          "location": "Greater Kolkata Area",
-          "department": "Expertrons Delhi",
+          "id": "senior-platform-engineer-architect-at-wissen-technology-4503424714",
+          "title": "Senior Platform Engineer / Architect",
+          "url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-architect-at-wissen-technology-4503424714",
+          "location": "Greater Bengaluru Area",
+          "department": "Wissen Technology",
           "type": "Easy Apply",
           "postedDate": "2026-12-17"
         },
         {
-          "id": "senior-staff-software-engineer-distributed-systems-at-druva-4503453935",
-          "title": "Senior Staff Software Engineer, Distributed Systems",
-          "url": "https://in.linkedin.com/jobs/view/senior-staff-software-engineer-distributed-systems-at-druva-4503453935",
-          "location": "Pune Division, Maharashtra, India",
-          "department": "Druva",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-17"
-        },
-        {
-          "id": "sr-software-engineer-r-d-6-10-years-at-zoid-technologies-private-limited-4502406992",
-          "title": "Sr. Software Engineer | R&amp;D |  6-10 Years",
-          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-r-d-6-10-years-at-zoid-technologies-private-limited-4502406992",
-          "location": "Noida, Uttar Pradesh, India",
-          "department": "Zoid Technologies Private Limited",
+          "id": "principal-devops-engineer-at-fluent-health-4501654372",
+          "title": "Principal DevOps Engineer",
+          "url": "https://in.linkedin.com/jobs/view/principal-devops-engineer-at-fluent-health-4501654372",
+          "location": "Mumbai, Maharashtra, India",
+          "department": "Fluent Health",
           "type": "Easy Apply",
           "postedDate": "2026-12-17"
         },
@@ -756,24 +701,6 @@
           "postedDate": "2026-12-16"
         },
         {
-          "id": "senior-software-engineer-fullstack-at-xplor-technologies-4494499360",
-          "title": "Senior Software Engineer - FullStack",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fullstack-at-xplor-technologies-4494499360",
-          "location": "Pune/Pimpri-Chinchwad Area",
-          "department": "Xplor Technologies",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-16"
-        },
-        {
-          "id": "senior-software-engineer-%E2%80%93-agentic-cloud-native-engineering-at-bosenet-systemhaus-gmbh-co-kg-4498188411",
-          "title": "Senior Software Engineer – Agentic &amp; Cloud-Native Engineering",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-agentic-cloud-native-engineering-at-bosenet-systemhaus-gmbh-co-kg-4498188411",
-          "location": "Kolkata, West Bengal, India",
-          "department": "Bosenet Systemhaus GmbH &amp; Co. KG",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-14"
-        },
-        {
           "id": "senior-software-engineer-backend-at-acceldata-4311108198",
           "title": "Senior Software Engineer - Backend",
           "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-backend-at-acceldata-4311108198",
@@ -783,40 +710,13 @@
           "postedDate": "2026-12-14"
         },
         {
-          "id": "staff-software-engineer-backend-at-acceldata-4332404685",
-          "title": "Staff Software Engineer- Backend",
-          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-backend-at-acceldata-4332404685",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "Acceldata",
+          "id": "senior-devops-engineer-at-dotsolved-systems-inc-4501409778",
+          "title": "Senior DevOps Engineer",
+          "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-dotsolved-systems-inc-4501409778",
+          "location": "Chennai, Tamil Nadu, India",
+          "department": "dotSolved Systems Inc.",
           "type": "Easy Apply",
           "postedDate": "2026-12-14"
-        },
-        {
-          "id": "staff-software-engineer-at-teradata-4467855386",
-          "title": "Staff Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-at-teradata-4467855386",
-          "location": "Pune/Pimpri-Chinchwad Area",
-          "department": "Teradata",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-14"
-        },
-        {
-          "id": "senior-backend-software-developer-at-dodge-construction-network-4469128466",
-          "title": "Senior Backend Software Developer",
-          "url": "https://in.linkedin.com/jobs/view/senior-backend-software-developer-at-dodge-construction-network-4469128466",
-          "location": "Kochi, Kerala, India",
-          "department": "Dodge Construction Network",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-12"
-        },
-        {
-          "id": "senior-java-software-engineer-at-inrhythm-4500153669",
-          "title": "Senior Java Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-java-software-engineer-at-inrhythm-4500153669",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "InRhythm",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-11"
         },
         {
           "id": "senior-backend-software-engineer-python-at-trivelta-4370494226",
@@ -826,24 +726,6 @@
           "department": "Trivelta",
           "type": "Easy Apply",
           "postedDate": "2026-12-11"
-        },
-        {
-          "id": "senior-full-stack-software-engineer-at-sonatype-4474985314",
-          "title": "Senior Full Stack Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-at-sonatype-4474985314",
-          "location": "Hyderabad, Telangana, India",
-          "department": "Sonatype",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-10"
-        },
-        {
-          "id": "senior-software-engineer-at-appian-4500665842",
-          "title": "Senior Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-appian-4500665842",
-          "location": "Chennai, Tamil Nadu, India",
-          "department": "Appian",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-10"
         },
         {
           "id": "senior-software-engineer-platform-engineering-at-roku-4458766990",
@@ -866,24 +748,13 @@
           "postedDate": "2026-12-09"
         },
         {
-          "id": "staff-software-engineer-hr-products-at-rippling-4499323753",
-          "title": "Staff Software Engineer - HR Products",
-          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-hr-products-at-rippling-4499323753",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "Rippling",
+          "id": "senior-devops-engineer-at-comscore-inc-4483691727",
+          "title": "Senior Devops Engineer",
+          "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-comscore-inc-4483691727",
+          "location": "Pune Division, Maharashtra, India",
+          "department": "Comscore, Inc.",
           "type": "Easy Apply",
-          "postedDate": "2026-12-09",
-          "salaryRange": "60 LPA",
-          "salarySource": "levels.fyi"
-        },
-        {
-          "id": "senior-java-software-engineer-at-tata-consultancy-services-4496881210",
-          "title": "Senior Java Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-java-software-engineer-at-tata-consultancy-services-4496881210",
-          "location": "Pune District, Maharashtra, India",
-          "department": "Tata Consultancy Services",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
           "id": "senior-software-engineer-%E2%80%93-cloud-platform-services-at-teradata-4497422178",
@@ -891,24 +762,6 @@
           "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-cloud-platform-services-at-teradata-4497422178",
           "location": "Bangalore Urban, Karnataka, India",
           "department": "Teradata",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-08"
-        },
-        {
-          "id": "staff-software-engineer-features-at-youtrip-4490183195",
-          "title": "Staff Software Engineer - Features",
-          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-features-at-youtrip-4490183195",
-          "location": "Chennai, Tamil Nadu, India",
-          "department": "YouTrip",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-08"
-        },
-        {
-          "id": "staff-software-development-engineer-web-at-jiohotstar-4497441324",
-          "title": "Staff Software Development Engineer - Web",
-          "url": "https://in.linkedin.com/jobs/view/staff-software-development-engineer-web-at-jiohotstar-4497441324",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "JioHotstar",
           "type": "Easy Apply",
           "postedDate": "2026-12-08"
         },
@@ -922,15 +775,6 @@
           "postedDate": "2026-12-07"
         },
         {
-          "id": "senior-software-engineer-golang-at-proximity-works-4507017235",
-          "title": "Senior Software Engineer - GoLang",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-golang-at-proximity-works-4507017235",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "Proximity Works",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-04"
-        },
-        {
           "id": "senior-aws-cloud-engineer-at-persistent-systems-4495779263",
           "title": "Senior AWS Cloud Engineer",
           "url": "https://in.linkedin.com/jobs/view/senior-aws-cloud-engineer-at-persistent-systems-4495779263",
@@ -938,15 +782,6 @@
           "department": "Persistent Systems",
           "type": "Easy Apply",
           "postedDate": "2026-12-04"
-        },
-        {
-          "id": "staff-engineer-backend-at-snapmint-4497601849",
-          "title": "Staff Engineer - Backend",
-          "url": "https://in.linkedin.com/jobs/view/staff-engineer-backend-at-snapmint-4497601849",
-          "location": "Gurugram, Haryana, India",
-          "department": "Snapmint",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-02"
         }
       ]
     }
