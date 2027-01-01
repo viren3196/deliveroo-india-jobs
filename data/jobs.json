@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T17:55:09.703Z",
+  "fetchedAt": "2027-01-01T23:13:47.111Z",
   "companies": {
     "salesforce": {
       "name": "Salesforce",
@@ -17,7 +17,26 @@
       "name": "LinkedIn",
       "targetRole": "Senior Software Engineer",
       "careersUrl": "https://www.linkedin.com/jobs/search/?f_C=1337&geoId=102713980",
-      "jobs": []
+      "jobs": [
+        {
+          "id": "sr-software-engineer-servicenow-at-linkedin-4496598473",
+          "title": "Sr Software Engineer - Servicenow",
+          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-servicenow-at-linkedin-4496598473",
+          "location": "Bengaluru, Karnataka, India",
+          "department": "LinkedIn",
+          "type": "Full time",
+          "postedDate": "2026-12-22"
+        },
+        {
+          "id": "sr-software-engineer-msft-dynamics-at-linkedin-4502092588",
+          "title": "Sr. Software Engineer - MSFT Dynamics",
+          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-msft-dynamics-at-linkedin-4502092588",
+          "location": "Bengaluru, Karnataka, India",
+          "department": "LinkedIn",
+          "type": "Full time",
+          "postedDate": "2026-12-18"
+        }
+      ]
     },
     "confluent": {
       "name": "Confluent",
@@ -395,6 +414,15 @@
           "postedDate": "2026-12-26"
         },
         {
+          "id": "senior-software-engineer-%E2%80%93-market-data-tradingview-integration-at-alpha-exchange-4504245943",
+          "title": "Senior Software Engineer – Market Data &amp; TradingView Integration",
+          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-market-data-tradingview-integration-at-alpha-exchange-4504245943",
+          "location": "South Mumbai, Maharashtra, India",
+          "department": "Alpha Exchange",
+          "type": "Easy Apply",
+          "postedDate": "2026-12-25"
+        },
+        {
           "id": "senior-software-engineer-at-scapia-4504455079",
           "title": "Senior Software Engineer",
           "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-scapia-4504455079",
@@ -429,6 +457,15 @@
           "department": "Legion Technologies",
           "type": "Easy Apply",
           "postedDate": "2026-12-18"
+        },
+        {
+          "id": "senior-software-engineer-c%2B%2B-backend-remote-at-jitterbit-4479255878",
+          "title": "Senior Software Engineer  C++ - Backend - Remote",
+          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%2B%2B-backend-remote-at-jitterbit-4479255878",
+          "location": "Pune/Pimpri-Chinchwad Area",
+          "department": "Jitterbit",
+          "type": "Easy Apply",
+          "postedDate": "2026-12-17"
         },
         {
           "id": "sr-software-engineer-r-d-6-10-years-at-zoid-technologies-private-limited-4502406992",
