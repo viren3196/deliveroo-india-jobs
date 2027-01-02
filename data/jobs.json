@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T23:13:47.111Z",
+  "fetchedAt": "2027-01-02T04:45:12.174Z",
   "companies": {
     "salesforce": {
       "name": "Salesforce",
@@ -17,26 +17,7 @@
       "name": "LinkedIn",
       "targetRole": "Senior Software Engineer",
       "careersUrl": "https://www.linkedin.com/jobs/search/?f_C=1337&geoId=102713980",
-      "jobs": [
-        {
-          "id": "sr-software-engineer-servicenow-at-linkedin-4496598473",
-          "title": "Sr Software Engineer - Servicenow",
-          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-servicenow-at-linkedin-4496598473",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "LinkedIn",
-          "type": "Full time",
-          "postedDate": "2026-12-22"
-        },
-        {
-          "id": "sr-software-engineer-msft-dynamics-at-linkedin-4502092588",
-          "title": "Sr. Software Engineer - MSFT Dynamics",
-          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-msft-dynamics-at-linkedin-4502092588",
-          "location": "Bengaluru, Karnataka, India",
-          "department": "LinkedIn",
-          "type": "Full time",
-          "postedDate": "2026-12-18"
-        }
-      ]
+      "jobs": []
     },
     "confluent": {
       "name": "Confluent",
@@ -396,112 +377,24 @@
           "postedDate": "2026-12-27"
         },
         {
-          "id": "software-dev-senior-engineer-at-sonicwall-4473775053",
-          "title": "Software Dev Senior Engineer",
-          "url": "https://in.linkedin.com/jobs/view/software-dev-senior-engineer-at-sonicwall-4473775053",
-          "location": "Pune Division, Maharashtra, India",
-          "department": "SonicWall",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-26"
-        },
-        {
-          "id": "staff-software-engineer-networking-at-tarana-wireless-4482721037",
-          "title": "Staff Software Engineer - Networking",
-          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-networking-at-tarana-wireless-4482721037",
-          "location": "Pune Division, Maharashtra, India",
-          "department": "Tarana Wireless",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-26"
-        },
-        {
-          "id": "senior-software-engineer-%E2%80%93-market-data-tradingview-integration-at-alpha-exchange-4504245943",
-          "title": "Senior Software Engineer – Market Data &amp; TradingView Integration",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-market-data-tradingview-integration-at-alpha-exchange-4504245943",
-          "location": "South Mumbai, Maharashtra, India",
-          "department": "Alpha Exchange",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-25"
-        },
-        {
-          "id": "senior-software-engineer-at-scapia-4504455079",
-          "title": "Senior Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-scapia-4504455079",
+          "id": "staff-software-engineer-backend-at-acceldata-4332404685",
+          "title": "Staff Software Engineer- Backend",
+          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-backend-at-acceldata-4332404685",
           "location": "Bengaluru, Karnataka, India",
-          "department": "Scapia",
+          "department": "Acceldata",
           "type": "Easy Apply",
-          "postedDate": "2026-12-22"
+          "postedDate": "2026-12-14"
         },
         {
-          "id": "senior-software-engineer-backend-at-ixigo-4505157159",
-          "title": "Senior Software Engineer - Backend",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-backend-at-ixigo-4505157159",
-          "location": "Gurugram, Haryana, India",
-          "department": "ixigo",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-22"
-        },
-        {
-          "id": "senior-software-engineer-full-stack-python-at-hyring%C2%AE-4504597518",
-          "title": "Senior Software Engineer (Full Stack, Python)",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-full-stack-python-at-hyring%C2%AE-4504597518",
-          "location": "Chennai, Tamil Nadu, India",
-          "department": "Hyring®",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-21"
-        },
-        {
-          "id": "full-stack-senior-software-engineer-at-legion-technologies-4493889312",
-          "title": "Full Stack Senior Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/full-stack-senior-software-engineer-at-legion-technologies-4493889312",
-          "location": "Pune District, Maharashtra, India",
-          "department": "Legion Technologies",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-18"
-        },
-        {
-          "id": "senior-software-engineer-c%2B%2B-backend-remote-at-jitterbit-4479255878",
-          "title": "Senior Software Engineer  C++ - Backend - Remote",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-c%2B%2B-backend-remote-at-jitterbit-4479255878",
-          "location": "Pune/Pimpri-Chinchwad Area",
-          "department": "Jitterbit",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-17"
-        },
-        {
-          "id": "sr-software-engineer-r-d-6-10-years-at-zoid-technologies-private-limited-4502406992",
-          "title": "Sr. Software Engineer | R&amp;D |  6-10 Years",
-          "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-r-d-6-10-years-at-zoid-technologies-private-limited-4502406992",
-          "location": "Noida, Uttar Pradesh, India",
-          "department": "Zoid Technologies Private Limited",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-17"
-        },
-        {
-          "id": "senior-software-engineer-fullstack-at-xplor-technologies-4494499360",
-          "title": "Senior Software Engineer - FullStack",
-          "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-fullstack-at-xplor-technologies-4494499360",
-          "location": "Pune/Pimpri-Chinchwad Area",
-          "department": "Xplor Technologies",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-16"
-        },
-        {
-          "id": "senior-java-software-engineer-at-inrhythm-4500153669",
-          "title": "Senior Java Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-java-software-engineer-at-inrhythm-4500153669",
+          "id": "staff-software-engineer-hr-products-at-rippling-4499323753",
+          "title": "Staff Software Engineer - HR Products",
+          "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-hr-products-at-rippling-4499323753",
           "location": "Bengaluru, Karnataka, India",
-          "department": "InRhythm",
+          "department": "Rippling",
           "type": "Easy Apply",
-          "postedDate": "2026-12-11"
-        },
-        {
-          "id": "senior-java-software-engineer-at-tata-consultancy-services-4496881210",
-          "title": "Senior Java Software Engineer",
-          "url": "https://in.linkedin.com/jobs/view/senior-java-software-engineer-at-tata-consultancy-services-4496881210",
-          "location": "Pune District, Maharashtra, India",
-          "department": "Tata Consultancy Services",
-          "type": "Easy Apply",
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09",
+          "salaryRange": "60 LPA",
+          "salarySource": "levels.fyi"
         }
       ]
     }
